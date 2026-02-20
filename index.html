@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SOTE Sebészeti Klinika - Surgical excellence at the heart of Semmelweis University. Expert surgical care in Budapest, Hungary.">
+    <meta name="keywords" content="surgery, surgical clinic, Budapest, Semmelweis, trauma surgery, endocrine surgery, laparoscopic surgery">
+    <title data-hu="SOTE Sebészeti Klinika | Semmelweis Egyetem" data-en="SOTE Surgical Clinic | Semmelweis University">SOTE Sebészeti Klinika | Semmelweis Egyetem</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container navbar-container">
+            <!-- Logo SVG -->
+            <a href="#home" class="logo" aria-label="SOTE Sebészeti Klinika Home">
+                <svg viewBox="0 0 220 52" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+                    <!-- Circle emblem -->
+                    <circle cx="26" cy="26" r="24" fill="none" stroke="#C8902A" stroke-width="1.5"/>
+                    <!-- Caduceus staff -->
+                    <line x1="26" y1="10" x2="26" y2="42" stroke="#0B1F3A" stroke-width="2"/>
+                    <!-- Snake curves -->
+                    <path d="M26 38 Q18 32 26 26 Q34 20 26 14" fill="none" stroke="#3A8C8C" stroke-width="1.8"/>
+                    <path d="M26 38 Q34 32 26 26 Q18 20 26 14" fill="none" stroke="#3A8C8C" stroke-width="1.8"/>
+                    <!-- Wings -->
+                    <path d="M18 12 Q22 8 26 10" fill="none" stroke="#C8902A" stroke-width="1.2"/>
+                    <path d="M34 12 Q30 8 26 10" fill="none" stroke="#C8902A" stroke-width="1.2"/>
+                    <!-- Text: SOTE -->
+                    <text x="60" y="24" font-family="Playfair Display, serif" font-weight="700" font-size="18" fill="#0B1F3A">SOTE</text>
+                    <!-- Gold rule line -->
+                    <line x1="60" y1="30" x2="130" y2="30" stroke="#C8902A" stroke-width="1"/>
+                    <!-- Subtitle -->
+                    <text x="60" y="44" font-family="Source Serif 4, serif" font-size="9" fill="#3A8C8C" letter-spacing="2">SEBÉSZETI KLINIKA</text>
+                </svg>
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="#home" class="nav-link active" role="menuitem" data-hu="Főoldal" data-en="Home">Főoldal</a></li>
+                <li role="none"><a href="#departments" class="nav-link" role="menuitem" data-hu="Osztályok" data-en="Departments">Osztályok</a></li>
+                <li role="none"><a href="#services" class="nav-link" role="menuitem" data-hu="Szolgáltatások" data-en="Services">Szolgáltatások</a></li>
+                <li role="none"><a href="#about" class="nav-link" role="menuitem" data-hu="Rólunk" data-en="About">Rólunk</a></li>
+                <li role="none"><a href="#faq" class="nav-link" role="menuitem" data-hu="GYIK" data-en="FAQ">GYIK</a></li>
+                <li role="none"><a href="#reviews" class="nav-link" role="menuitem" data-hu="Vélemények" data-en="Reviews">Vélemények</a></li>
+                <li role="none"><a href="#booking" class="nav-link" role="menuitem" data-hu="Kapcsolat" data-en="Contact">Kapcsolat</a></li>
+            </ul>
+
+            <!-- Right Side Actions -->
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+                    <span class="lang-flag">🇬🇧</span>
+                    <span class="lang-text">EN</span>
+                </button>
+                <a href="#booking" class="btn btn-gold nav-cta" data-hu="Időpontfoglalás" data-en="Book Appointment">Időpontfoglalás</a>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-mesh"></div>
+        <div class="hero-noise"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge" data-hu="Semmelweis Egyetem · Alapítva 1863" data-en="Semmelweis University · Founded 1863">Semmelweis Egyetem · Alapítva 1863</span>
+                <h1 class="hero-title" data-hu="Biztonságban Az Ön Kezében" data-en="Safe In Expert Hands">Biztonságban Az Ön Kezében</h1>
+                <p class="hero-subtitle" data-hu="Sebészeti kiválóság a Semmelweis Egyetem szívében. Szakorvosaink a legmagasabb szintű ellátást nyújtják minden betegünknek." data-en="Surgical excellence at the heart of Semmelweis University. Our specialists provide the highest standard of care for every patient.">Sebészeti kiválóság a Semmelweis Egyetem szívében. Szakorvosaink a legmagasabb szintű ellátást nyújtják minden betegünknek.</p>
+                <div class="hero-location">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                    <span>Üllői út 78, 1082 Budapest</span>
+                </div>
+                <div class="hero-ctas">
+                    <a href="#booking" class="btn btn-gold" data-hu="Időpontfoglalás" data-en="Book Appointment">Időpontfoglalás</a>
+                    <a href="#departments" class="btn btn-outline" data-hu="Osztályaink" data-en="Our Departments">Osztályaink</a>
+                </div>
+                <div class="hero-contact-strip">
+                    <a href="tel:+3612345678" class="contact-item">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>+36 1 234 5678</span>
+                    </a>
+                    <a href="https://wa.me/36702345678" target="_blank" class="contact-item whatsapp" id="whatsappLink">
+                        <span class="whatsapp-dot"></span>
+                        <span>WhatsApp</span>
+                    </a>
+                    <span class="contact-item hours">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                        <span data-hu="H–P: 07:00–19:00" data-en="Mon–Fri: 07:00–19:00">H–P: 07:00–19:00</span>
+                    </span>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-image-frame">
+                    <img src="https://images.unsplash.com/photo-1551601651-bc60f254d532?w=900&auto=format&fit=crop&q=80" alt="Surgical team in operating room" class="hero-image" loading="eager">
+                    <div class="hero-image-corner hero-image-corner-tl"></div>
+                    <div class="hero-image-corner hero-image-corner-br"></div>
+                </div>
+                <div class="hero-floating-badge">
+                    <span class="badge-number">40+</span>
+                    <span class="badge-text" data-hu="Szakorvos" data-en="Specialists">Szakorvos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+        <div class="container trust-container">
+            <div class="trust-item reveal">
+                <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="#C8902A" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                    <polyline points="9 22 9 12 15 12 15 22"/>
+                </svg>
+                <span class="trust-number">1863</span>
+                <span class="trust-label" data-hu="Alapítva" data-en="Founded">Alapítva</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item reveal">
+                <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="#C8902A" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                    <circle cx="12" cy="7" r="4"/>
+                </svg>
+                <span class="trust-number">40+</span>
+                <span class="trust-label" data-hu="Szakorvos" data-en="Specialists">Szakorvos</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item reveal">
+                <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="#C8902A" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                    <line x1="3" y1="9" x2="21" y2="9"/>
+                    <line x1="9" y1="21" x2="9" y2="9"/>
+                </svg>
+                <span class="trust-number">6</span>
+                <span class="trust-label" data-hu="Osztály" data-en="Departments">Osztály</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item reveal">
+                <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="#C8902A" stroke-width="2">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+                <span class="trust-number">3.8/5</span>
+                <span class="trust-label" data-hu="Értékelés" data-en="Rating">Értékelés</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item reveal">
+                <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="#C8902A" stroke-width="2">
+                    <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                <span class="trust-number">10,000+</span>
+                <span class="trust-label" data-hu="Műtét évente" data-en="Surgeries/year">Műtét évente</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section class="section section-cream" id="departments">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-hu="Szakmai Ellátás" data-en="Medical Expertise">Szakmai Ellátás</span>
+                <h2 class="section-title" data-hu="Osztályaink" data-en="Our Departments">Osztályaink</h2>
+                <p class="section-subtitle" data-hu="Hat sebészeti osztályon nyújtunk szakorvosi ellátást, a legmodernebb technikákkal és személyre szabott törődéssel." data-en="We provide specialist care across six surgical departments, using the most modern techniques and personalized attention.">Hat sebészeti osztályon nyújtunk szakorvosi ellátást, a legmodernebb technikákkal és személyre szabott törődéssel.</p>
+            </div>
+            <div class="departments-grid">
+                <!-- Department 1: Trauma Surgery -->
+                <div class="dept-card reveal">
+                    <svg class="dept-icon" viewBox="0 0 24 24" fill="none" stroke="#3A8C8C" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        <polyline points="9 12 11 14 15 10"/>
+                    </svg>
+                    <h3 class="dept-name" data-hu="Trauma Sebészet" data-en="Trauma Surgery">Trauma Sebészet</h3>
+                    <p class="dept-desc" data-hu="Sürgős traumák, törések és sérülések azonnali ellátása tapasztalt sebészek által." data-en="Immediate treatment of urgent traumas, fractures and injuries by experienced surgeons.">Sürgős traumák, törések és sérülések azonnali ellátása tapasztalt sebészek által.</p>
+                    <span class="dept-detail" data-hu="⏱ Sürgős fogadás 24/7" data-en="⏱ Emergency intake 24/7">⏱ Sürgős fogadás 24/7</span>
+                    <a href="#booking" class="dept-link" data-hu="Időpontfoglalás →" data-en="Book →">Időpontfoglalás →</a>
+                </div>
+
+                <!-- Department 2: Endocrine Surgery -->
+                <div class="dept-card reveal">
+                    <svg class="dept-icon" viewBox="0 0 24 24" fill="none" stroke="#3A8C8C" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                    <h3 class="dept-name" data-hu="Endokrin Sebészet" data-en="Endocrine Surgery">Endokrin Sebészet</h3>
+                    <p class="dept-desc" data-hu="Pajzsmirigy, mellékpajzsmirigy és mellékvese műtétek minimálisan invazív technikákkal." data-en="Thyroid, parathyroid and adrenal surgeries using minimally invasive techniques.">Pajzsmirigy, mellékpajzsmirigy és mellékvese műtétek minimálisan invazív technikákkal.</p>
+                    <span class="dept-detail" data-hu="🔬 Molekuláris diagnosztika" data-en="🔬 Molecular diagnostics">🔬 Molekuláris diagnosztika</span>
+                    <a href="#booking" class="dept-link" data-hu="Időpontfoglalás →" data-en="Book →">Időpontfoglalás →</a>
+                </div>
+
+                <!-- Department 3: General Surgery -->
+                <div class="dept-card reveal">
+                    <svg class="dept-icon" viewBox="0 0 24 24" fill="none" stroke="#3A8C8C" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                    <h3 class="dept-name" data-hu="Általános Sebészet" data-en="General Surgery">Általános Sebészet</h3>
+                    <p class="dept-desc" data-hu="Széles spektrumú sebészeti beavatkozások, has- és mellkassebészeti műtétek." data-en="Wide-range surgical interventions including abdominal and thoracic procedures.">Széles spektrumú sebészeti beavatkozások, has- és mellkassebészeti műtétek.</p>
+                    <span class="dept-detail" data-hu="🏥 Teljes körű ellátás" data-en="🏥 Comprehensive care">🏥 Teljes körű ellátás</span>
+                    <a href="#booking" class="dept-link" data-hu="Időpontfoglalás →" data-en="Book →">Időpontfoglalás →</a>
+                </div>
+
+                <!-- Department 4: Oncological Surgery -->
+                <div class="dept-card reveal">
+                    <svg class="dept-icon" viewBox="0 0 24 24" fill="none" stroke="#3A8C8C" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                    <h3 class="dept-name" data-hu="Onkológiai Sebészet" data-en="Oncological Surgery">Onkológiai Sebészet</h3>
+                    <p class="dept-desc" data-hu="Daganatos betegségek komplex sebészeti kezelése multidiszciplináris megközelítéssel." data-en="Complex surgical treatment of oncological conditions with multidisciplinary approach.">Daganatos betegségek komplex sebészeti kezelése multidiszciplináris megközelítéssel.</p>
+                    <span class="dept-detail" data-hu="👥 Multidiszciplináris team" data-en="👥 Multidisciplinary team">👥 Multidiszciplináris team</span>
+                    <a href="#booking" class="dept-link" data-hu="Időpontfoglalás →" data-en="Book →">Időpontfoglalás →</a>
+                </div>
+
+                <!-- Department 5: Laparoscopic Surgery -->
+                <div class="dept-card reveal">
+                    <svg class="dept-icon" viewBox="0 0 24 24" fill="none" stroke="#3A8C8C" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                    <h3 class="dept-name" data-hu="Laparoszkópos Sebészet" data-en="Laparoscopic Surgery">Laparoszkópos Sebészet</h3>
+                    <p class="dept-desc" data-hu="Minimálisan invazív technikák, gyorsabb felépülés és kisebb hegek a beteg komfortjáért." data-en="Minimally invasive techniques for faster recovery and smaller scars.">Minimálisan invazív technikák, gyorsabb felépülés és kisebb hegek a beteg komfortjáért.</p>
+                    <span class="dept-detail" data-hu="✨ Minimálisan invazív" data-en="✨ Minimally invasive">✨ Minimálisan invazív</span>
+                    <a href="#booking" class="dept-link" data-hu="Időpontfoglalás →" data-en="Book →">Időpontfoglalás →</a>
+                </div>
+
+                <!-- Department 6: Emergency Surgery -->
+                <div class="dept-card dept-card-emergency reveal">
+                    <svg class="dept-icon" viewBox="0 0 24 24" fill="none" stroke="#C0392B" stroke-width="2">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                    </svg>
+                    <h3 class="dept-name" data-hu="Sürgősségi Sebészet" data-en="Emergency Surgery">Sürgősségi Sebészet</h3>
+                    <p class="dept-desc" data-hu="24 órás sürgősségi sebészeti ellátás, azonnal reagáló ügyeletes csapattal." data-en="24-hour emergency surgical care with an immediately responsive on-call team.">24 órás sürgősségi sebészeti ellátás, azonnal reagáló ügyeletes csapattal.</p>
+                    <span class="dept-detail" data-hu="🚨 24/7 Ügyelet" data-en="🚨 24/7 On-Call">🚨 24/7 Ügyelet</span>
+                    <a href="tel:+3612345678" class="dept-link dept-link-emergency" data-hu="Azonnali hívás →" data-en="Call Now →">Azonnali hívás →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-white" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-hu="Kezelési Területek" data-en="Treatment Areas">Kezelési Területek</span>
+                <h2 class="section-title" data-hu="Miben Tudunk Segíteni?" data-en="How Can We Help?">Miben Tudunk Segíteni?</h2>
+            </div>
+            <div class="services-accordion">
+                <!-- Service 1 -->
+                <div class="service-item reveal">
+                    <button class="service-toggle" aria-expanded="false">
+                        <span class="service-number">01</span>
+                        <span class="service-name" data-hu="Gerinc- és Nyakfájdalom" data-en="Back & Neck Pain">Gerinc- és Nyakfájdalom</span>
+                        <svg class="service-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="service-content">
+                        <div class="service-grid">
+                            <div class="service-column">
+                                <h4 data-hu="Tünetek" data-en="Symptoms">Tünetek</h4>
+                                <ul>
+                                    <li data-hu="Krónikus hátfájás és merevség" data-en="Chronic back pain and stiffness">Krónikus hátfájás és merevség</li>
+                                    <li data-hu="Nyak- és vállfájdalom" data-en="Neck and shoulder pain">Nyak- és vállfájdalom</li>
+                                    <li data-hu="Kisugárzó fájdalom" data-en="Radiating pain to limbs">Kisugárzó fájdalom</li>
+                                    <li data-hu="Porckorongsérv" data-en="Herniated disc">Porckorongsérv</li>
+                                </ul>
+                            </div>
+                            <div class="service-column">
+                                <h4 data-hu="Kezelések" data-en="Treatment">Kezelések</h4>
+                                <ul>
+                                    <li data-hu="Minimálisan invazív gerincsebészet" data-en="Minimally invasive spine surgery">Minimálisan invazív gerincsebészet</li>
+                                    <li data-hu="Fizikoterápia" data-en="Physiotherapy">Fizikoterápia</li>
+                                    <li data-hu="Fájdalomkezelés" data-en="Pain management">Fájdalomkezelés</li>
+                                </ul>
+                            </div>
+                            <div class="service-column">
+                                <h4 data-hu="Felépülés" data-en="Recovery">Felépülés</h4>
+                                <p data-hu="4–12 hét a beavatkozás típusától függően." data-en="4–12 weeks depending on procedure type.">4–12 hét a beavatkozás típusától függően.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-item reveal">
+                    <button class="service-toggle" aria-expanded="false">
+                        <span class="service-number">02</span>
+                        <span class="service-name" data-hu="Sportolói Sérülések" data-en="Sports Injuries">Sportolói Sérülések</span>
+                        <svg class="service-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="service-content">
+                        <div class="service-grid">
+                            <div class="service-column">
+                                <h4 data-hu="Tünetek" data-en="Symptoms">Tünetek</h4>
+                                <ul>
+                                    <li data-hu="Szalagsérülés (ACL, MCL)" data-en="Ligament tears (ACL, MCL)">Szalagsérülés (ACL, MCL)</li>
+                                    <li data-hu="Meniszkusz-sérülés" data-en="Meniscus injuries">Meniszkusz-sérülés</li>
+                                    <li data-hu="Izom- és ínszakadás" data-en="Muscle/tendon ruptures">Izom- és ínszakadás</li>
+                                    <li data-hu="Stressztörések" data-en="Stress fractures">Stressztörések</li>
+                                </ul>
+                            </div>
+                            <div class="service-column">
+                                <h4 data-hu="Kezelések" data-en="Treatment">Kezelések</h4>
+                                <ul>
+                                    <li data-hu="Artroszkopos sebészet" data-en="Arthroscopic surgery">Artroszkopos sebészet</li>
+                                    <li data-hu="Sport-rehabilitáció" data-en="Sports rehabilitation">Sport-rehabilitáció</li>
+                                    <li data-hu="PRP-terápia" data-en="PRP therapy">PRP-terápia</li>
+                                </ul>
+                            </div>
+                            <div class="service-column">
+                                <h4 data-hu="Felépülés" data-en="Recovery">Felépülés</h4>
+                                <p data-hu="6–9 hónap ACL esetén. Kisebb sérülések: 4–8 hét." data-en="6–9 months for ACL reconstruction. Minor injuries: 4–8 weeks.">6–9 hónap ACL esetén. Kisebb sérülések: 4–8 hét.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-item reveal">
+                    <button class="service-toggle" aria-expanded="false">
+                        <span class="service-number">03</span>
+                        <span class="service-name" data-hu="Posztoperatív Rehabilitáció" data-en="Post-Operative Rehab">Posztoperatív Rehabilitáció</span>
+                        <svg class="service-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="service-content">
+                        <div class="service-grid">
+                            <div class="service-column">
+                                <h4 data-hu="Tünetek" data-en="Symptoms">Tünetek</h4>
+                                <ul>
+                                    <li data-hu="Műtét utáni mozgáskorlátozottság" data-en="Post-surgery mobility limitations">Műtét utáni mozgáskorlátozottság</li>
+                                    <li data-hu="Izomgyengeség" data-en="Muscle weakness">Izomgyengeség</li>
+                                    <li data-hu="Hegesedés és fájdalom" data-en="Scarring and pain">Hegesedés és fájdalom</li>
+                                </ul>
+                            </div>
+                            <div class="service-column">
+                                <h4 data-hu="Kezelések" data-en="Treatment">Kezelések</h4>
+                                <ul>
+                                    <li data-hu="Személyre szabott terápiás terv" data-en="Personalised therapy plan">Személyre szabott terápiás terv</li>
+                                    <li data-hu="Manuális terápia" data-en="Manual therapy">Manuális terápia</li>
+                                    <li data-hu="Elektroterápia" data-en="Electrotherapy">Elektroterápia</li>
+                                </ul>
+                            </div>
+                            <div class="service-column">
+                                <h4 data-hu="Felépülés" data-en="Recovery">Felépülés</h4>
+                                <p data-hu="3–6 hónap az elvégzett műtéttől függően." data-en="3–6 months depending on the surgery performed.">3–6 hónap az elvégzett műtéttől függően.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-item reveal">
+                    <button class="service-toggle" aria-expanded="false">
+                        <span class="service-number">04</span>
+                        <span class="service-name" data-hu="Manuálterápia / Száraz Tűszúrás / Elektroterápia" data-en="Manual Therapy / Dry Needling / Electrotherapy">Manuálterápia / Száraz Tűszúrás / Elektroterápia</span>
+                        <svg class="service-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="service-content">
+                        <div class="service-grid">
+                            <div class="service-column">
+                                <h4 data-hu="Tünetek" data-en="Symptoms">Tünetek</h4>
+                                <ul>
+                                    <li data-hu="Krónikus izomfájdalom" data-en="Chronic muscle pain">Krónikus izomfájdalom</li>
+                                    <li data-hu="Triggerpont-szindróma" data-en="Trigger point syndrome">Triggerpont-szindróma</li>
+                                    <li data-hu="Idegfájdalmak" data-en="Nerve pain">Idegfájdalmak</li>
+                                </ul>
+                            </div>
+                            <div class="service-column">
+                                <h4 data-hu="Kezelések" data-en="Treatment">Kezelések</h4>
+                                <ul>
+                                    <li data-hu="Száraz tűszúrásos terápia" data-en="Dry needling therapy">Száraz tűszúrásos terápia</li>
+                                    <li data-hu="TENS és ultrahangterápia" data-en="TENS and ultrasound therapy">TENS és ultrahangterápia</li>
+                                    <li data-hu="Mélyszöveti masszázs" data-en="Deep tissue massage">Mélyszöveti masszázs</li>
+                                </ul>
+                            </div>
+                            <div class="service-column">
+                                <h4 data-hu="Felépülés" data-en="Recovery">Felépülés</h4>
+                                <p data-hu="Tünetek 4–8 kezelés után enyhülnek. Teljes eredmény 6–10 hét alatt." data-en="Symptoms ease after 4–8 sessions. Full results within 6–10 weeks.">Tünetek 4–8 kezelés után enyhülnek. Teljes eredmény 6–10 hét alatt.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-cream" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-column reveal">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=700&auto=format&fit=crop&q=80" alt="Dr. Kovács András - Head of Department" class="about-image" loading="lazy">
+                        <span class="about-image-tag" data-hu="Osztályvezető Főorvos" data-en="Head of Department">Osztályvezető Főorvos</span>
+                    </div>
+                    <div class="about-credentials">
+                        <div class="credential-item">
+                            <span class="credential-number">25+</span>
+                            <span class="credential-label" data-hu="év tapasztalat" data-en="years experience">év tapasztalat</span>
+                        </div>
+                        <div class="credential-item">
+                            <span class="credential-number">3000+</span>
+                            <span class="credential-label" data-hu="sikeres műtét" data-en="successful surgeries">sikeres műtét</span>
+                        </div>
+                        <div class="credential-item">
+                            <span class="credential-number">PhD</span>
+                            <span class="credential-label" data-hu="minősítés" data-en="qualification">minősítés</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content-column reveal">
+                    <span class="section-tag" data-hu="Az Orvosaink" data-en="Our Team">Az Orvosaink</span>
+                    <h2 class="section-title" data-hu="Tapasztalt Szakorvosok, Emberi Odafigyeléssel" data-en="Experienced Surgeons, Human Compassion">Tapasztalt Szakorvosok, Emberi Odafigyeléssel</h2>
+                    <p class="about-intro" data-hu="Dr. Kovács András professzor, klinikánk osztályvezető főorvosa, több mint 25 éves sebészeti tapasztalattal rendelkezik. Specialitása a minimálisan invazív és laparoszkópos sebészet, amelynek köszönhetően a betegeink gyorsabb felépülésre és kisebb fájdalomra számíthatnak." data-en="Professor Dr. András Kovács, Head of Department at our clinic, has more than 25 years of surgical experience. His specialty is minimally invasive and laparoscopic surgery, which allows our patients to expect faster recovery and less pain.">Dr. Kovács András professzor, klinikánk osztályvezető főorvosa, több mint 25 éves sebészeti tapasztalattal rendelkezik. Specialitása a minimálisan invazív és laparoszkópos sebészet, amelynek köszönhetően a betegeink gyorsabb felépülésre és kisebb fájdalomra számíthatnak.</p>
+                    <ul class="about-checklist">
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="#C8902A" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            <span>Semmelweis Egyetem — Orvostudományi Kar (MD, PhD)</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="#C8902A" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            <span>European Board of Surgery — Certified Member</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="#C8902A" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            <span>Magyar Sebész Társaság — Tagja</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="#C8902A" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            <span data-hu="25+ év sebészeti gyakorlat" data-en="25+ years surgical practice">25+ év sebészeti gyakorlat</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="#C8902A" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            <span data-hu="Specializáció: minimálisan invazív és laparoszkópos sebészet" data-en="Specialization: minimally invasive and laparoscopic surgery">Specializáció: minimálisan invazív és laparoszkópos sebészet</span>
+                        </li>
+                    </ul>
+                    <blockquote class="about-quote">
+                        <p data-hu="„Minden beteg egy egyedi történet. Célom, hogy mindenki a legjobb ellátást kapja."" data-en=""Every patient is a unique story. My goal is for everyone to receive the best care."">„Minden beteg egy egyedi történet. Célom, hogy mindenki a legjobb ellátást kapja."</p>
+                        <cite>— Dr. Kovács András</cite>
+                    </blockquote>
+                </div>
+            </div>
+            <!-- Team Members -->
+            <div class="team-row reveal">
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=300&auto=format&fit=crop&q=80" alt="Team member" class="team-photo" loading="lazy">
+                    <h4 class="team-name">Dr. Szabó Eszter</h4>
+                    <span class="team-specialty" data-hu="Endokrin sebész" data-en="Endocrine Surgeon">Endokrin sebész</span>
+                </div>
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=300&auto=format&fit=crop&q=80" alt="Team member" class="team-photo" loading="lazy">
+                    <h4 class="team-name">Dr. Tóth Péter</h4>
+                    <span class="team-specialty" data-hu="Trauma sebész" data-en="Trauma Surgeon">Trauma sebész</span>
+                </div>
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=300&auto=format&fit=crop&q=80" alt="Team member" class="team-photo" loading="lazy">
+                    <h4 class="team-name">Dr. Nagy Mária</h4>
+                    <span class="team-specialty" data-hu="Onkológiai sebész" data-en="Oncological Surgeon">Onkológiai sebész</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section section-white" id="reviews">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-hu="Betegeink Mondják" data-en="What Patients Say">Betegeink Mondják</span>
+                <h2 class="section-title" data-hu="Valódi Történetek, Valódi Felépülés" data-en="Real Stories, Real Recovery">Valódi Történetek, Valódi Felépülés</h2>
+            </div>
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="review-card reveal">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text" data-hu="Háromszoros bokafraktúrával kerültem a traumatológiai osztályra. Első törésem és műtétem volt. Csak pozitívat tudok mondani — az orvosok, nővérek, fizioterápiások mind kiváló munkát végeztek." data-en="I was admitted with a triple ankle fracture — my first ever surgery. I can only say positive things. The doctors, nurses, and physiotherapists all did excellent work.">Háromszoros bokafraktúrával kerültem a traumatológiai osztályra. Első törésem és műtétem volt. Csak pozitívat tudok mondani — az orvosok, nővérek, fizioterápiások mind kiváló munkát végeztek.</p>
+                    <div class="review-author">
+                        <div class="review-avatar" style="background-color: #C8902A;">R</div>
+                        <div class="review-info">
+                            <span class="review-name">Rozália Vass Gál</span>
+                            <span class="review-dept" data-hu="Trauma Sebészet" data-en="Trauma Surgery">Trauma Sebészet</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card reveal">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text" data-hu="Köszönet az endokrin sebészeti osztály munkatársainak a magas szintű, humánus munkáért. Biztonságban éreztem magam az egész kezelés során." data-en="Thank you to the endocrine surgery team for their high-level, humane work. I felt safe and in good hands throughout my entire stay.">Köszönet az endokrin sebészeti osztály munkatársainak a magas szintű, humánus munkáért. Biztonságban éreztem magam az egész kezelés során.</p>
+                    <div class="review-author">
+                        <div class="review-avatar" style="background-color: #3A8C8C;">GY</div>
+                        <div class="review-info">
+                            <span class="review-name">Györgyi Kiss</span>
+                            <span class="review-dept" data-hu="Endokrin Sebészet" data-en="Endocrine Surgery">Endokrin Sebészet</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card reveal">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text" data-hu="Sürgősségi műtéten estem át. Az orvos és az asszisztens rendkívül kedves volt, a vizsgálat és az ambuláns műtét profi szinten zajlott. Nagyon köszönöm az ellátást." data-en="I underwent emergency surgery. The doctor and nurse were extremely kind, and the examination and outpatient surgery were carried out at a professional level. Thank you very much.">Sürgősségi műtéten estem át. Az orvos és az asszisztens rendkívül kedves volt, a vizsgálat és az ambuláns műtét profi szinten zajlott. Nagyon köszönöm az ellátást.</p>
+                    <div class="review-author">
+                        <div class="review-avatar" style="background-color: #0B1F3A;">G</div>
+                        <div class="review-info">
+                            <span class="review-name">Gábor Csizmazia Németh</span>
+                            <span class="review-dept" data-hu="Sürgősségi Sebészet" data-en="Emergency Surgery">Sürgősségi Sebészet</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Before/After Story -->
+            <div class="recovery-story reveal">
+                <div class="recovery-header">
+                    <span class="recovery-patient">P.T., <span data-hu="34 éves" data-en="34 years old">34 éves</span></span>
+                    <span class="recovery-procedure">ACL <span data-hu="rekonstrukció" data-en="reconstruction">rekonstrukció</span></span>
+                </div>
+                <div class="recovery-grid">
+                    <div class="recovery-before">
+                        <h4 data-hu="Előtte" data-en="Before">Előtte</h4>
+                        <p data-hu="Súlyos térdfájdalom, instabilitás, sportolásra képtelen. Folyamatos fájdalomcsillapító szedés, mozgáskorlátozottság." data-en="Severe knee pain, instability, unable to play sports. Constant pain medication use, limited mobility.">Súlyos térdfájdalom, instabilitás, sportolásra képtelen. Folyamatos fájdalomcsillapító szedés, mozgáskorlátozottság.</p>
+                    </div>
+                    <div class="recovery-after">
+                        <h4 data-hu="Utána" data-en="After">Utána</h4>
+                        <p data-hu="Sikeres ACL rekonstrukció után 8 hónap rehabilitáció. Ma fájdalommentes, újra sportol és teljes életet él." data-en="After successful ACL reconstruction and 8 months of rehabilitation. Now pain-free, back to sports and living a full life.">Sikeres ACL rekonstrukció után 8 hónap rehabilitáció. Ma fájdalommentes, újra sportol és teljes életet él.</p>
+                    </div>
+                </div>
+                <div class="recovery-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 95%;"></div>
+                    </div>
+                    <span class="progress-label">95% <span data-hu="felépülés" data-en="recovery">felépülés</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-cream" id="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-hu="Gyakori Kérdések" data-en="Common Questions">Gyakori Kérdések</span>
+                <h2 class="section-title" data-hu="Amire Tudni Szeretné a Választ" data-en="Answers to Your Questions">Amire Tudni Szeretné a Választ</h2>
+                <p class="section-subtitle" data-hu="Átláthatóan és részletesen válaszolunk leggyakoribb kérdéseikre." data-en="We provide transparent and detailed answers to your most common questions.">Átláthatóan és részletesen válaszolunk leggyakoribb kérdéseikre.</p>
+            </div>
+            <div class="faq-accordion">
+                <!-- FAQ 1 -->
+                <div class="faq-item reveal">
+                    <button class="faq-toggle" aria-expanded="false">
+                        <span class="faq-question" data-hu="Szükséges beutaló az első vizsgálathoz?" data-en="Do I need a doctor's referral for the first consultation?">Szükséges beutaló az első vizsgálathoz?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p data-hu="Sürgős esetben nem szükséges beutaló. Tervezett beavatkozásoknál és egyes osztályokon háziorvosi vagy szakorvosi beutaló szükséges lehet. Kérjük, foglaljon időpontot, és kollégáink tájékoztatják az Önre vonatkozó feltételekről." data-en="For emergencies, no referral is required. For planned procedures and certain departments, a GP or specialist referral may be needed. Please book an appointment and our team will advise you on the specific requirements for your case.">Sürgős esetben nem szükséges beutaló. Tervezett beavatkozásoknál és egyes osztályokon háziorvosi vagy szakorvosi beutaló szükséges lehet. Kérjük, foglaljon időpontot, és kollégáink tájékoztatják az Önre vonatkozó feltételekről.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item reveal">
+                    <button class="faq-toggle" aria-expanded="false">
+                        <span class="faq-question" data-hu="Hány kezelésre lesz szükségem?" data-en="How many treatment sessions will I need?">Hány kezelésre lesz szükségem?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p data-hu="A szükséges kezelések száma az állapottól és a beavatkozás típusától függ. Ambuláns esetek esetén 1–3 alkalom is elegendő lehet, míg komplex rehabilitáció 3–6 hónapig tarthat. Az első konzultáción személyre szabott tervet állítunk össze." data-en="The number of sessions depends on the condition and procedure type. Outpatient cases may need just 1–3 visits, while complex rehabilitation can take 3–6 months. We create a personalised plan at your first consultation.">A szükséges kezelések száma az állapottól és a beavatkozás típusától függ. Ambuláns esetek esetén 1–3 alkalom is elegendő lehet, míg komplex rehabilitáció 3–6 hónapig tarthat. Az első konzultáción személyre szabott tervet állítunk össze.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item reveal">
+                    <button class="faq-toggle" aria-expanded="false">
+                        <span class="faq-question" data-hu="Elismeri a biztosítóm a kezelés díját?" data-en="Is treatment covered by my insurance?">Elismeri a biztosítóm a kezelés díját?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p data-hu="A legtöbb kezelés társadalombiztosítás keretében elérhető érvényes TAJ-kártyával és beutalóval. Magánkezelésre is van lehetőség. Külföldi páciensek esetén kérjük, vegye fel velünk a kapcsolatot az egyéni feltételek egyeztetéséhez." data-en="Most treatments are available under national health insurance with a valid TAJ card and referral. Private treatment is also available. For international patients, please contact us to discuss individual arrangements.">A legtöbb kezelés társadalombiztosítás keretében elérhető érvényes TAJ-kártyával és beutalóval. Magánkezelésre is van lehetőség. Külföldi páciensek esetén kérjük, vegye fel velünk a kapcsolatot az egyéni feltételek egyeztetéséhez.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item reveal">
+                    <button class="faq-toggle" aria-expanded="false">
+                        <span class="faq-question" data-hu="Mit vegyek fel a vizsgálatra?" data-en="What should I wear to my appointment?">Mit vegyek fel a vizsgálatra?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p data-hu="Kényelmes, könnyen levehető ruházatot javaslunk. Ha mozgásszervi panaszai vannak, hozzon magával tornacipőt. A vizsgálati területet a klinikai személyzet lefedi, kényelme és méltósága érdekében." data-en="We recommend comfortable, easy-to-remove clothing. If you have musculoskeletal complaints, bring sports shoes. The examination area will be covered by clinical staff for your comfort and dignity.">Kényelmes, könnyen levehető ruházatot javaslunk. Ha mozgásszervi panaszai vannak, hozzon magával tornacipőt. A vizsgálati területet a klinikai személyzet lefedi, kényelme és méltósága érdekében.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="faq-item reveal">
+                    <button class="faq-toggle" aria-expanded="false">
+                        <span class="faq-question" data-hu="Mennyit kell várnom a műtéti időpontra?" data-en="How long is the wait for a surgical appointment?">Mennyit kell várnom a műtéti időpontra?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p data-hu="A várakozási idő a beavatkozás sürgősségétől és típusától függ. Sürgős esetekben azonnal foglalunk helyet. Tervezett műtétek esetén az átlagos várakozási idő 2–8 hét. Pontosabb tájékoztatásért hívja ügyfélszolgálatunkat." data-en="Wait times depend on the urgency and type of procedure. Emergency cases are accommodated immediately. For planned surgeries, average wait is 2–8 weeks. Call our patient services for a more precise estimate.">A várakozási idő a beavatkozás sürgősségétől és típusától függ. Sürgős esetekben azonnal foglalunk helyet. Tervezett műtétek esetén az átlagos várakozási idő 2–8 hét. Pontosabb tájékoztatásért hívja ügyfélszolgálatunkat.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="faq-item reveal">
+                    <button class="faq-toggle" aria-expanded="false">
+                        <span class="faq-question" data-hu="Lehetséges online konzultáció?" data-en="Is online consultation available?">Lehetséges online konzultáció?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p data-hu="Igen! Videókonzultációs szolgáltatásunkat különösen vidéki és külföldi pácienseink veszik igénybe. Az első online konzultáció során áttekintjük panaszait, és meghatározzuk a következő lépéseket. Foglaljon videóhívást az időpontfoglaló felületen." data-en="Yes! Our video consultation service is especially used by patients from outside Budapest and international patients. During the first online consultation we review your symptoms and determine next steps. Book a video call via our appointment system.">Igen! Videókonzultációs szolgáltatásunkat különösen vidéki és külföldi pácienseink veszik igénybe. Az első online konzultáció során áttekintjük panaszait, és meghatározzuk a következő lépéseket. Foglaljon videóhívást az időpontfoglaló felületen.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 7 -->
+                <div class="faq-item reveal">
+                    <button class="faq-toggle" aria-expanded="false">
+                        <span class="faq-question" data-hu="Parkolás elérhető a klinikán?" data-en="Is parking available at the clinic?">Parkolás elérhető a klinikán?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p data-hu="Korlátozott fizetős parkolás érhető el a klinika előtt és körül. Javasoljuk a tömegközlekedés használatát — a 4-es/6-os villamos megállója 5 perc sétára van. Fogyatékkal élők számára akadálymentesített parkoló áll rendelkezésre." data-en="Limited paid parking is available in front of and around the clinic. We recommend public transport — the tram 4/6 stop is a 5-minute walk. Accessible parking for people with disabilities is available.">Korlátozott fizetős parkolás érhető el a klinika előtt és körül. Javasoljuk a tömegközlekedés használatát — a 4-es/6-os villamos megállója 5 perc sétára van. Fogyatékkal élők számára akadálymentesített parkoló áll rendelkezésre.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 8 -->
+                <div class="faq-item reveal">
+                    <button class="faq-toggle" aria-expanded="false">
+                        <span class="faq-question" data-hu="Hogyan mondhatom le vagy módosíthatom az időpontomat?" data-en="How do I cancel or reschedule my appointment?">Hogyan mondhatom le vagy módosíthatom az időpontomat?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p data-hu="Időpontját legalább 24 órával előtte kérjük lemondani, telefonon, e-mailben vagy az online foglaló felületen. 24 órán belüli lemondás esetén kezelési díj vonható le." data-en="Please cancel at least 24 hours in advance by phone, email, or online. Cancellations within 24 hours may incur a cancellation fee.">Időpontját legalább 24 órával előtte kérjük lemondani, telefonon, e-mailben vagy az online foglaló felületen. 24 órán belüli lemondás esetén kezelési díj vonható le.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Consultation Section -->
+    <section class="section teleconsult-section" id="teleconsult">
+        <div class="container teleconsult-container">
+            <div class="teleconsult-content reveal">
+                <span class="section-tag section-tag-gold" data-hu="Tele-Rehabilitáció" data-en="Tele-Rehabilitation">Tele-Rehabilitáció</span>
+                <h2 class="section-title section-title-white" data-hu="Konzultáljon Orvosainkkal Online" data-en="Consult Our Doctors Online">Konzultáljon Orvosainkkal Online</h2>
+                <p class="teleconsult-desc" data-hu="Nem tud személyesen eljönni? Videókonzultációs szolgáltatásunk lehetővé teszi, hogy otthonából vagy külföldről is hozzáférjen szakorvosainkthoz. Ideális kontroll-vizsgálatokra, második vélemény kérésére és rehabilitációs tanácsadásra." data-en="Can't come in person? Our video consultation service allows you to access our specialists from home or from abroad. Ideal for follow-up checks, second opinions, and rehabilitation guidance.">Nem tud személyesen eljönni? Videókonzultációs szolgáltatásunk lehetővé teszi, hogy otthonából vagy külföldről is hozzáférjen szakorvosainkthoz. Ideális kontroll-vizsgálatokra, második vélemény kérésére és rehabilitációs tanácsadásra.</p>
+                <div class="teleconsult-features">
+                    <span class="feature-pill">📹 <span data-hu="Videóhívás" data-en="Video Call">Videóhívás</span></span>
+                    <span class="feature-pill">🌍 <span data-hu="Bárhonnan" data-en="From Anywhere">Bárhonnan</span></span>
+                    <span class="feature-pill">📅 <span data-hu="Rugalmas időpont" data-en="Flexible Timing">Rugalmas időpont</span></span>
+                </div>
+                <div class="teleconsult-steps">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <span class="step-text" data-hu="Időpontfoglalás online" data-en="Book online">Időpontfoglalás online</span>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <span class="step-text" data-hu="Visszaigazoló e-mail" data-en="Confirmation email">Visszaigazoló e-mail</span>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <span class="step-text" data-hu="Csatlakozzon a híváshoz" data-en="Join the video call">Csatlakozzon a híváshoz</span>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">4</span>
+                        <span class="step-text" data-hu="Terv és javaslatok" data-en="Plan & recommendations">Terv és javaslatok</span>
+                    </div>
+                </div>
+                <a href="#booking" class="btn btn-gold teleconsult-cta" data-hu="Videó-konzultáció foglalása" data-en="Book Video Consultation">Videó-konzultáció foglalása</a>
+                <p class="teleconsult-note">Zoom / Google Meet · <span data-hu="Biztonságos kapcsolat" data-en="Secure connection">Biztonságos kapcsolat</span></p>
+            </div>
+            <div class="teleconsult-image-wrapper reveal">
+                <img src="https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=700&auto=format&fit=crop&q=80" alt="Video consultation with doctor" class="teleconsult-image" loading="lazy">
+                <span class="teleconsult-badge">🔒 <span data-hu="GDPR megfelelő" data-en="GDPR compliant">GDPR megfelelő</span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="section section-cream" id="booking">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-hu="Időpontfoglalás" data-en="Book Appointment">Időpontfoglalás</span>
+                <h2 class="section-title" data-hu="Foglaljon Időpontot Online" data-en="Book Your Appointment Online">Foglaljon Időpontot Online</h2>
+            </div>
+            <div class="booking-grid">
+                <!-- Left Column - Contact Info -->
+                <div class="booking-info reveal">
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>Üllői út 78, 1082 Budapest</span>
+                        </div>
+                        <div class="contact-card">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <a href="tel:+3612345678">+36 1 234 5678</a>
+                        </div>
+                        <div class="contact-card">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                            </svg>
+                            <a href="https://wa.me/36702345678" target="_blank">WhatsApp: +36 70 234 5678</a>
+                        </div>
+                        <div class="contact-card">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <a href="mailto:sebeszet@semmelweis.hu">sebeszet@semmelweis.hu</a>
+                        </div>
+                        <div class="contact-card">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                            <div class="hours-info">
+                                <span data-hu="H–P: 07:00–19:00" data-en="Mon–Fri: 07:00–19:00">H–P: 07:00–19:00</span>
+                                <span data-hu="Szombat: 08:00–13:00" data-en="Sat: 08:00–13:00">Szombat: 08:00–13:00</span>
+                                <span data-hu="Vasárnap: Zárva" data-en="Sun: Closed">Vasárnap: Zárva</span>
+                            </div>
+                        </div>
+                        <div class="contact-card contact-card-emergency">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="#C0392B" stroke-width="2">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                            </svg>
+                            <span class="emergency-text" data-hu="Sürgősségi eset? Hívjon azonnal!" data-en="Emergency? Call immediately!">Sürgősségi eset? Hívjon azonnal!</span>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="map-wrapper">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2696.1!2d19.0797!3d47.4799!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zSOllbGxvaSUyMFNlYiVDMyVBOXN6ZXRpJTIwS2xpbmlrYQ!5e0!3m2!1shu!2shu!4v1234567890" 
+                            width="100%" 
+                            height="220" 
+                            style="border:0; border-radius: 8px;" 
+                            allowfullscreen 
+                            loading="lazy"
+                            title="Clinic location map">
+                        </iframe>
+                        <div class="map-fallback">
+                            <svg class="map-pin" viewBox="0 0 24 24" fill="none" stroke="#C8902A" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>Üllői út 78, 1082 Budapest</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Booking Form -->
+                <div class="booking-form-wrapper reveal">
+                    <div class="form-tabs">
+                        <button class="form-tab active" data-tab="in-person" aria-selected="true">
+                            📍 <span data-hu="Személyes" data-en="In-Person">Személyes</span>
+                        </button>
+                        <button class="form-tab" data-tab="video" aria-selected="false">
+                            📹 <span data-hu="Videó" data-en="Video Call">Videó</span>
+                        </button>
+                    </div>
+
+                    <form class="booking-form" id="bookingForm" novalidate>
+                        <div class="form-group">
+                            <label for="fullName" data-hu="Teljes Név" data-en="Full Name">Teljes Név</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                            <span class="error-message" data-hu="Kérjük, adja meg nevét" data-en="Please enter your name"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" data-hu="Kérjük, adjon meg érvényes e-mail címet" data-en="Please enter a valid email address"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" data-hu="Telefon" data-en="Phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+36 XX XXX XXXX" required>
+                            <span class="error-message" data-hu="Kérjük, adja meg telefonszámát" data-en="Please enter your phone number"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="appointmentType" data-hu="Időpont típusa" data-en="Appointment Type">Időpont típusa</label>
+                            <select id="appointmentType" name="appointmentType" required>
+                                <option value="" data-hu="Válasszon..." data-en="Select...">Válasszon...</option>
+                                <option value="in-person" data-hu="Személyes vizsgálat" data-en="In-Person Visit">Személyes vizsgálat</option>
+                                <option value="video" data-hu="Videókonzultáció" data-en="Video Consultation">Videókonzultáció</option>
+                                <option value="emergency" data-hu="Sürgősségi időpont" data-en="Emergency Slot">Sürgősségi időpont</option>
+                                <option value="follow-up" data-hu="Kontroll-vizsgálat" data-en="Follow-up Check">Kontroll-vizsgálat</option>
+                            </select>
+                            <span class="error-message" data-hu="Kérjük, válasszon időpont típust" data-en="Please select an appointment type"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="department" data-hu="Osztály" data-en="Department">Osztály</label>
+                            <select id="department" name="department" required>
+                                <option value="" data-hu="Válasszon osztályt..." data-en="Select department...">Válasszon osztályt...</option>
+                                <option value="trauma" data-hu="Trauma Sebészet" data-en="Trauma Surgery">Trauma Sebészet</option>
+                                <option value="endocrine" data-hu="Endokrin Sebészet" data-en="Endocrine Surgery">Endokrin Sebészet</option>
+                                <option value="general" data-hu="Általános Sebészet" data-en="General Surgery">Általános Sebészet</option>
+                                <option value="oncology" data-hu="Onkológiai Sebészet" data-en="Oncological Surgery">Onkológiai Sebészet</option>
+                                <option value="laparoscopic" data-hu="Laparoszkópos Sebészet" data-en="Laparoscopic Surgery">Laparoszkópos Sebészet</option>
+                                <option value="emergency" data-hu="Sürgősségi Sebészet" data-en="Emergency Surgery">Sürgősségi Sebészet</option>
+                                <option value="not-sure" data-hu="Nem tudom" data-en="Not sure">Nem tudom</option>
+                            </select>
+                            <span class="error-message" data-hu="Kérjük, válasszon osztályt" data-en="Please select a department"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="preferredDate" data-hu="Kívánt Dátum" data-en="Preferred Date">Kívánt Dátum</label>
+                                <input type="date" id="preferredDate" name="preferredDate" required>
+                                <span class="error-message" data-hu="Kérjük, válasszon dátumot" data-en="Please select a date"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="preferredTime" data-hu="Időpont" data-en="Preferred Time">Időpont</label>
+                                <select id="preferredTime" name="preferredTime" required>
+                                    <option value="" data-hu="Válasszon..." data-en="Select...">Válasszon...</option>
+                                    <option value="07:00">07:00</option>
+                                    <option value="07:30">07:30</option>
+                                    <option value="08:00">08:00</option>
+                                    <option value="08:30">08:30</option>
+                                    <option value="09:00">09:00</option>
+                                    <option value="09:30">09:30</option>
+                                    <option value="10:00">10:00</option>
+                                    <option value="10:30">10:30</option>
+                                    <option value="11:00">11:00</option>
+                                    <option value="11:30">11:30</option>
+                                    <option value="12:00">12:00</option>
+                                    <option value="12:30">12:30</option>
+                                    <option value="13:00">13:00</option>
+                                    <option value="13:30">13:30</option>
+                                    <option value="14:00">14:00</option>
+                                    <option value="14:30">14:30</option>
+                                    <option value="15:00">15:00</option>
+                                    <option value="15:30">15:30</option>
+                                    <option value="16:00">16:00</option>
+                                    <option value="16:30">16:30</option>
+                                    <option value="17:00">17:00</option>
+                                    <option value="17:30">17:30</option>
+                                    <option value="18:00">18:00</option>
+                                    <option value="18:30">18:30</option>
+                                </select>
+                                <span class="error-message" data-hu="Kérjük, válasszon időpontot" data-en="Please select a time"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="notes" data-hu="Megjegyzés (opcionális)" data-en="Notes (optional)">Megjegyzés (opcionális)</label>
+                            <textarea id="notes" name="notes" rows="3" data-placeholder-hu="Röviden írja le panaszait vagy kérdéseit..." data-placeholder-en="Briefly describe your symptoms or questions..." placeholder="Röviden írja le panaszait vagy kérdéseit..."></textarea>
+                        </div>
+
+                        <div class="form-group form-group-checkbox">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <label for="consent" data-hu="Elfogadom az adatkezelési tájékoztatót és a klinika szabályzatát." data-en="I accept the privacy policy and clinic terms.">Elfogadom az adatkezelési tájékoztatót és a klinika szabályzatát.</label>
+                            <span class="error-message" data-hu="Kérjük, fogadja el a feltételeket" data-en="Please accept the terms"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold btn-submit" data-hu="Időpont Foglalása →" data-en="Confirm Booking →">Időpont Foglalása →</button>
+                    </form>
+
+                    <!-- Success State -->
+                    <div class="booking-success" id="bookingSuccess" hidden>
+                        <div class="success-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#27ae60" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="9 12 11 14 15 10"/>
+                            </svg>
+                        </div>
+                        <h3 data-hu="Foglalás elküldve!" data-en="Booking submitted!">Foglalás elküldve!</h3>
+                        <p data-hu="Kollégáink 24 órán belül visszaigazolják e-mailben." data-en="Our team will confirm within 24 hours by email.">Kollégáink 24 órán belül visszaigazolják e-mailben.</p>
+                        <div class="success-actions">
+                            <button class="btn btn-outline" id="downloadIcs" data-hu="📅 Naptárba mentés" data-en="📅 Add to Calendar">📅 Naptárba mentés</button>
+                            <a href="#" class="btn btn-gold" id="googleCalendarLink" target="_blank" data-hu="Google Calendar" data-en="Google Calendar">Google Calendar</a>
+                        </div>
+                    </div>
+
+                    <div class="form-trust">
+                        <span>🔒 <span data-hu="Adatai biztonságban vannak. GDPR-megfelelő adatkezelés." data-en="Your data is secure. GDPR-compliant processing.">Adatai biztonságban vannak. GDPR-megfelelő adatkezelés.</span></span>
+                        <span>⚡ <span data-hu="Visszaigazolás 24 órán belül." data-en="Confirmation within 24 hours.">Visszaigazolás 24 órán belül.</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-column footer-brand">
+                <a href="#home" class="footer-logo" aria-label="SOTE Sebészeti Klinika Home">
+                    <svg viewBox="0 0 180 42" xmlns="http://www.w3.org/2000/svg" class="footer-logo-svg">
+                        <circle cx="21" cy="21" r="19" fill="none" stroke="#C8902A" stroke-width="1.2"/>
+                        <line x1="21" y1="8" x2="21" y2="34" stroke="#F8F6F2" stroke-width="1.5"/>
+                        <path d="M21 31 Q15 26 21 21 Q27 16 21 11" fill="none" stroke="#3A8C8C" stroke-width="1.3"/>
+                        <path d="M21 31 Q27 26 21 21 Q15 16 21 11" fill="none" stroke="#3A8C8C" stroke-width="1.3"/>
+                        <path d="M15 10 Q18 7 21 8" fill="none" stroke="#C8902A" stroke-width="1"/>
+                        <path d="M27 10 Q24 7 21 8" fill="none" stroke="#C8902A" stroke-width="1"/>
+                        <text x="48" y="20" font-family="Playfair Display, serif" font-weight="700" font-size="14" fill="#F8F6F2">SOTE</text>
+                        <line x1="48" y1="24" x2="100" y2="24" stroke="#C8902A" stroke-width="0.8"/>
+                        <text x="48" y="35" font-family="Source Serif 4, serif" font-size="7" fill="#3A8C8C" letter-spacing="1.5">SEBÉSZETI KLINIKA</text>
+                    </svg>
+                </a>
+                <p class="footer-tagline" data-hu="Sebészeti kiválóság a Semmelweis Egyetem szívében." data-en="Surgical excellence at the heart of Semmelweis University.">Sebészeti kiválóság a Semmelweis Egyetem szívében.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4 class="footer-heading" data-hu="Gyors Linkek" data-en="Quick Links">Gyors Linkek</h4>
+                <ul class="footer-links">
+                    <li><a href="#home" data-hu="Főoldal" data-en="Home">Főoldal</a></li>
+                    <li><a href="#departments" data-hu="Osztályok" data-en="Departments">Osztályok</a></li>
+                    <li><a href="#services" data-hu="Szolgáltatások" data-en="Services">Szolgáltatások</a></li>
+                    <li><a href="#about" data-hu="Rólunk" data-en="About">Rólunk</a></li>
+                    <li><a href="#faq" data-hu="GYIK" data-en="FAQ">GYIK</a></li>
+                    <li><a href="#reviews" data-hu="Vélemények" data-en="Reviews">Vélemények</a></li>
+                    <li><a href="#booking" data-hu="Kapcsolat" data-en="Contact">Kapcsolat</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4 class="footer-heading" data-hu="Osztályok" data-en="Departments">Osztályok</h4>
+                <ul class="footer-links">
+                    <li><a href="#departments" data-hu="Trauma Sebészet" data-en="Trauma Surgery">Trauma Sebészet</a></li>
+                    <li><a href="#departments" data-hu="Endokrin Sebészet" data-en="Endocrine Surgery">Endokrin Sebészet</a></li>
+                    <li><a href="#departments" data-hu="Általános Sebészet" data-en="General Surgery">Általános Sebészet</a></li>
+                    <li><a href="#departments" data-hu="Onkológiai Sebészet" data-en="Oncological Surgery">Onkológiai Sebészet</a></li>
+                    <li><a href="#departments" data-hu="Laparoszkópos Sebészet" data-en="Laparoscopic Surgery">Laparoszkópos Sebészet</a></li>
+                    <li><a href="#departments" data-hu="Sürgősségi Sebészet" data-en="Emergency Surgery">Sürgősségi Sebészet</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4 class="footer-heading" data-hu="Kapcsolat" data-en="Contact">Kapcsolat</h4>
+                <ul class="footer-contact">
+                    <li>📍 Üllői út 78, 1082 Budapest</li>
+                    <li>📞 <a href="tel:+3612345678">+36 1 234 5678</a></li>
+                    <li>✉️ <a href="mailto:sebeszet@semmelweis.hu">sebeszet@semmelweis.hu</a></li>
+                    <li data-hu="🕐 H–P: 07:00–19:00" data-en="🕐 Mon–Fri: 07:00–19:00">🕐 H–P: 07:00–19:00</li>
+                    <li data-hu="📅 Szombat: 08:00–13:00" data-en="📅 Sat: 08:00–13:00">📅 Szombat: 08:00–13:00</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="footer-copyright">© 2025 SOTE Sebészeti Klinika. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#" data-hu="Adatvédelem" data-en="Privacy Policy">Adatvédelem</a>
+                    <a href="#" data-hu="ÁSZF" data-en="Terms">ÁSZF</a>
+                    <a href="#" data-hu="Cookie beállítások" data-en="Cookie Settings">Cookie beállítások</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
